@@ -1,126 +1,82 @@
 {
-  "configs": [],
-  "proxies": [
+  "configs": [
     {
-      "key": "roy.gamerha.co.uk:23",
-      "link": "tg://proxy?server=roy.gamerha.co.uk&port=23&secret=eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267)",
-      "channel": "iRo Proxy | پروکسی",
-      "t_link": "https://t.me/myvpn1404/27749",
-      "source_link": "https://t.me/iroproxy/58568",
-      "latency": 117,
-      "flag": "🇮🇷",
-      "ts": 1796901822.806843
-    },
-    {
-      "key": "roy.gamerha.co.uk:23",
-      "link": "tg://proxy?server=roy.gamerha.co.uk&port=23&secret=7tDW4RG62lUR_M6VhN6tvu9hY20ub3Jn)",
-      "channel": "iRo Proxy | پروکسی",
-      "t_link": "https://t.me/myvpn1404/27748",
-      "source_link": "https://t.me/iroproxy/58568",
-      "latency": 112,
-      "flag": "🇮🇷",
-      "ts": 1796901822.5519302
-    },
-    {
-      "key": "roy.gamerha.co.uk:23",
-      "link": "tg://proxy?server=roy.gamerha.co.uk&port=23&secret=7tDW4RG62lUR_M6VhN6tvu9hY20ub3Jn",
-      "channel": "iRo Proxy | پروکسی",
-      "t_link": "https://t.me/myvpn1404/27747",
-      "source_link": "https://t.me/iroproxy/58568",
-      "latency": 125,
-      "flag": "🇮🇷",
-      "ts": 1796901822.2582836
-    },
-    {
-      "key": "roy.gamerha.co.uk:23",
-      "link": "tg://proxy?server=roy.gamerha.co.uk&port=23&secret=eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267",
-      "channel": "iRo Proxy | پروکسی",
-      "t_link": "https://t.me/myvpn1404/27746",
-      "source_link": "https://t.me/iroproxy/58568",
-      "latency": 174,
-      "flag": "🇮🇷",
-      "ts": 1796901821.985679
-    },
-    {
-      "key": "165.245.163.52:8443",
-      "link": "tg://proxy?server=165.245.163.52&port=8443&secret=ee65bd1a5041a89725a89f5b640fb49d6f7777772e636c6f7564666c6172652e636f6d",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27745",
-      "source_link": "https://t.me/darkproxy/17411",
-      "latency": 41,
-      "flag": "🇺🇸",
-      "ts": 1796894372.1439266
-    },
-    {
-      "key": "165.245.171.178:443",
-      "link": "tg://proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27744",
-      "source_link": "https://t.me/darkproxy/17411",
-      "latency": 37,
-      "flag": "🇺🇸",
-      "ts": 1796894371.8522959
-    },
-    {
-      "key": "201.79.136.110:443",
-      "link": "tg://proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27743",
-      "source_link": "https://t.me/darkproxy/17411",
-      "latency": 46,
-      "flag": "🇺🇸",
-      "ts": 1796894371.5422654
-    },
-    {
-      "key": "165.245.171.178:443",
-      "link": "tg://proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d)",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27742",
-      "source_link": "https://t.me/darkproxy/17411",
-      "latency": 36,
-      "flag": "🇺🇸",
-      "ts": 1796894371.2503805
-    },
-    {
-      "key": "165.245.161.252:443",
-      "link": "tg://proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27741",
-      "source_link": "https://t.me/darkproxy/17411",
-      "latency": 55,
-      "flag": "🇺🇸",
-      "ts": 1796894370.9386861
-    },
-    {
-      "key": "165.245.163.52:8443",
-      "link": "tg://proxy?server=165.245.163.52&port=8443&secret=ee65bd1a5041a89725a89f5b640fb49d6f7777772e636c6f7564666c6172652e636f6d)",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27740",
-      "source_link": "https://t.me/darkproxy/17411",
-      "latency": 44,
-      "flag": "🇺🇸",
-      "ts": 1796894370.6497188
-    },
-    {
-      "key": "201.79.136.110:443",
-      "link": "tg://proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d)",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27739",
-      "source_link": "https://t.me/darkproxy/17411",
+      "protocol": "VMESS",
+      "config": "vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkB2cG5iYXog8J+NrSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9```",
       "latency": 38,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27756",
+      "source_link": "https://t.me/anty_filter/24765",
       "flag": "🇺🇸",
-      "ts": 1796894370.3446133
+      "country": "United States",
+      "ts": 1797021557.6815507
     },
     {
-      "key": "165.245.161.252:443",
-      "link": "tg://proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d)",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27738",
-      "source_link": "https://t.me/darkproxy/17411",
-      "latency": 37,
-      "flag": "🇺🇸",
-      "ts": 1796894370.0590339
+      "protocol": "VLESS",
+      "config": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&host=st3b6e5.rumedia-cdn.com&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#%40vpnbaz%20%F0%9F%8D%8B%E2%80%8D%F0%9F%9F%A9",
+      "latency": 1178,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27755",
+      "source_link": "https://t.me/anty_filter/24765",
+      "flag": "🇩🇪",
+      "country": "Germany",
+      "ts": 1797021557.2443821
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#%40vpnbaz%20%E2%98%82%EF%B8%8F",
+      "latency": 187,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27754",
+      "source_link": "https://t.me/anty_filter/24765",
+      "flag": "🇳🇱",
+      "country": "The Netherlands",
+      "ts": 1797021555.7041132
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#%40vpnbaz%20%F0%9F%8C%8A",
+      "latency": 189,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27753",
+      "source_link": "https://t.me/anty_filter/24765",
+      "flag": "🇳🇱",
+      "country": "The Netherlands",
+      "ts": 1797021555.1447597
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&host=st3b6e5.rumedia-cdn.com&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#%40vpnbaz%20%F0%9F%9B%B8",
+      "latency": 153,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27752",
+      "source_link": "https://t.me/anty_filter/24765",
+      "flag": "🇩🇪",
+      "country": "Germany",
+      "ts": 1797021554.5970428
+    },
+    {
+      "protocol": "SS",
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#%40vpnbaz%20%E2%AD%90",
+      "latency": 164,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27751",
+      "source_link": "https://t.me/anty_filter/24765",
+      "flag": "🇨🇭",
+      "country": "Switzerland",
+      "ts": 1797021554.1047125
     }
   ],
-  "files": []
+  "proxies": [],
+  "files": [
+    {
+      "name": "Vireo.npvt",
+      "ext": "NPVT",
+      "channel": "VPN MARKET",
+      "link": "https://t.me/anty_filter/24768",
+      "t_link": "https://t.me/myvpn1404/27750",
+      "original_caption": "🔷 کانفیگ NPV Tunnel (نپسترنت)\n\n✅ تست شده و متصل \n\n\nبرنامه مورد نیاز :\n\nدانلود NPV Tunnel از گوگل پلی (اندروید)\n\nدانلود NPV Tunnel به صورت فایل (اندروید)\n\nدانلود NPV Tunnel از اپ استور (آیفون)\n\n\n@vpnbaz",
+      "ts": 1797021553.405042
+    }
+  ]
 }

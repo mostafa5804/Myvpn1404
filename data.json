@@ -1,6 +1,72 @@
 {
   "configs": [
     {
+      "protocol": "VMESS",
+      "config": "vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkB2cG5iYXog8J+NrSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9```",
+      "latency": 39,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27859",
+      "source_link": "https://t.me/anty_filter/24809",
+      "flag": "🇺🇸",
+      "country": "United States",
+      "ts": 1797457088.2775035
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#%40vpnbaz%20%F0%9F%8C%8A",
+      "latency": 188,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27858",
+      "source_link": "https://t.me/anty_filter/24809",
+      "flag": "🇳🇱",
+      "country": "The Netherlands",
+      "ts": 1797457087.862812
+    },
+    {
+      "protocol": "SS",
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#%40vpnbaz%20%F0%9F%8D%8B%E2%80%8D%F0%9F%9F%A9",
+      "latency": 174,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27857",
+      "source_link": "https://t.me/anty_filter/24809",
+      "flag": "🇮🇷",
+      "country": "Iran",
+      "ts": 1797457087.3576124
+    },
+    {
+      "protocol": "SS",
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.201.129:19999#%40vpnbaz%20%E2%98%82%EF%B8%8F",
+      "latency": 156,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27856",
+      "source_link": "https://t.me/anty_filter/24809",
+      "flag": "🇬🇧",
+      "country": "United Kingdom",
+      "ts": 1797457086.8654647
+    },
+    {
+      "protocol": "SS",
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#%40vpnbaz%20%F0%9F%9B%B8",
+      "latency": 166,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27855",
+      "source_link": "https://t.me/anty_filter/24809",
+      "flag": "🇨🇭",
+      "country": "Switzerland",
+      "ts": 1797457086.3951156
+    },
+    {
+      "protocol": "SS",
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.110.60.9:19999#%40vpnbaz%20%E2%AD%90",
+      "latency": 171,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/27854",
+      "source_link": "https://t.me/anty_filter/24809",
+      "flag": "🇬🇧",
+      "country": "United Kingdom",
+      "ts": 1797457085.897569
+    },
+    {
       "protocol": "VLESS",
       "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.44.139:22223?encryption=none&security=none&type=tcp#OurChannel",
       "latency": 136,

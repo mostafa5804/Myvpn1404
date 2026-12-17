@@ -1,6 +1,17 @@
 {
   "configs": [
     {
+      "protocol": "VLESS",
+      "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.45.59:22223?encryption=none&security=none&type=tcp#OurChannel",
+      "latency": 139,
+      "channel": "کانفیگ فیلترشکن v2ray vpn",
+      "t_link": "https://t.me/myvpn1404/27930",
+      "source_link": "https://t.me/v2rayvpnchannel/7410",
+      "flag": "🇬🇧",
+      "country": "United Kingdom",
+      "ts": 1797524710.615735
+    },
+    {
       "protocol": "VMESS",
       "config": "vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkB2cG5iYXog8J+NrSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9```",
       "latency": 39,
@@ -65,20 +76,49 @@
       "flag": "🇬🇧",
       "country": "United Kingdom",
       "ts": 1797457085.897569
-    },
-    {
-      "protocol": "VLESS",
-      "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.44.139:22223?encryption=none&security=none&type=tcp#OurChannel",
-      "latency": 136,
-      "channel": "کانفیگ فیلترشکن v2ray vpn",
-      "t_link": "https://t.me/myvpn1404/27853",
-      "source_link": "https://t.me/v2rayvpnchannel/7396",
-      "flag": "🇫🇷",
-      "country": "France",
-      "ts": 1797423431.589223
     }
   ],
   "proxies": [
+    {
+      "key": "50.116.37.226:4366",
+      "link": "tg://proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09",
+      "channel": "دارک پروکسی | Proxy mtproto",
+      "t_link": "https://t.me/myvpn1404/27929",
+      "source_link": "https://t.me/darkproxy/17463",
+      "latency": 61,
+      "flag": "🇺🇸",
+      "ts": 1797524701.723242
+    },
+    {
+      "key": "172.235.191.232:80",
+      "link": "tg://proxy?server=172.235.191.232&port=80&secret=EERighJJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "channel": "دارک پروکسی | Proxy mtproto",
+      "t_link": "https://t.me/myvpn1404/27928",
+      "source_link": "https://t.me/darkproxy/17463",
+      "latency": 143,
+      "flag": "🇳🇱",
+      "ts": 1797524701.2839777
+    },
+    {
+      "key": "50.116.37.226:4366",
+      "link": "tg://proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09)",
+      "channel": "دارک پروکسی | Proxy mtproto",
+      "t_link": "https://t.me/myvpn1404/27927",
+      "source_link": "https://t.me/darkproxy/17463",
+      "latency": 67,
+      "flag": "🇺🇸",
+      "ts": 1797524700.84484
+    },
+    {
+      "key": "172.235.191.232:80",
+      "link": "tg://proxy?server=172.235.191.232&port=80&secret=EERighJJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA)",
+      "channel": "دارک پروکسی | Proxy mtproto",
+      "t_link": "https://t.me/myvpn1404/27926",
+      "source_link": "https://t.me/darkproxy/17463",
+      "latency": 143,
+      "flag": "🇳🇱",
+      "ts": 1797524700.3864522
+    },
     {
       "key": "62.60.184.120:2053",
       "link": "tg://proxy?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
@@ -738,46 +778,6 @@
       "latency": 180,
       "flag": "🇮🇷",
       "ts": 1797461058.6895685
-    },
-    {
-      "key": "50.116.37.226:4366",
-      "link": "tg://proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27852",
-      "source_link": "https://t.me/darkproxy/17451",
-      "latency": 67,
-      "flag": "🇺🇸",
-      "ts": 1797423422.9288614
-    },
-    {
-      "key": "50.116.37.226:4366",
-      "link": "tg://proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09)",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27851",
-      "source_link": "https://t.me/darkproxy/17451",
-      "latency": 67,
-      "flag": "🇺🇸",
-      "ts": 1797423422.6246712
-    },
-    {
-      "key": "torobchesho.co.uk.:443",
-      "link": "tg://proxy?server=torobchesho.co.uk.&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b)",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27850",
-      "source_link": "https://t.me/darkproxy/17451",
-      "latency": 60,
-      "flag": "🇨🇦",
-      "ts": 1797423422.3284822
-    },
-    {
-      "key": "torobchesho.co.uk.:443",
-      "link": "tg://proxy?server=torobchesho.co.uk.&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b",
-      "channel": "دارک پروکسی | Proxy mtproto",
-      "t_link": "https://t.me/myvpn1404/27849",
-      "source_link": "https://t.me/darkproxy/17451",
-      "latency": 101,
-      "flag": "🇨🇦",
-      "ts": 1797423422.0247412
     }
   ],
   "files": []

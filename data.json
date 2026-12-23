@@ -1,6 +1,72 @@
 {
   "configs": [
     {
+      "protocol": "SS",
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2008",
+      "latency": 162,
+      "channel": "پروکسی | کانفیگ | 🅱️plan",
+      "t_link": "https://t.me/myvpn1404/28161",
+      "source_link": "https://t.me/planB_net/3913",
+      "flag": "🇳🇱",
+      "country": "The Netherlands",
+      "ts": 1798004200.1013718
+    },
+    {
+      "protocol": "SS",
+      "config": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2007",
+      "latency": 152,
+      "channel": "پروکسی | کانفیگ | 🅱️plan",
+      "t_link": "https://t.me/myvpn1404/28160",
+      "source_link": "https://t.me/planB_net/3913",
+      "flag": "🇬🇧",
+      "country": "United Kingdom",
+      "ts": 1798004199.473381
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=uk.safebridge.ir#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2006",
+      "latency": 773,
+      "channel": "پروکسی | کانفیگ | 🅱️plan",
+      "t_link": "https://t.me/myvpn1404/28159",
+      "source_link": "https://t.me/planB_net/3913",
+      "flag": "🇮🇷",
+      "country": "Iran",
+      "ts": 1798004199.0056403
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn76.whitenetwork.cloud:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2005",
+      "latency": 220,
+      "channel": "پروکسی | کانفیگ | 🅱️plan",
+      "t_link": "https://t.me/myvpn1404/28158",
+      "source_link": "https://t.me/planB_net/3913",
+      "flag": "🇷🇺",
+      "country": "Russia",
+      "ts": 1798004197.896597
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@leviko-de3137.shopingggg.ir:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=dur.sky-vault.top&sid=3cbc3d737fb9c4af&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2004",
+      "latency": 535,
+      "channel": "پروکسی | کانفیگ | 🅱️plan",
+      "t_link": "https://t.me/myvpn1404/28157",
+      "source_link": "https://t.me/planB_net/3913",
+      "flag": "🇩🇪",
+      "country": "Germany",
+      "ts": 1798004197.360901
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2001",
+      "latency": 154,
+      "channel": "پروکسی | کانفیگ | 🅱️plan",
+      "t_link": "https://t.me/myvpn1404/28156",
+      "source_link": "https://t.me/planB_net/3913",
+      "flag": "🇳🇱",
+      "country": "The Netherlands",
+      "ts": 1798004196.5125449
+    },
+    {
       "protocol": "VMESS",
       "config": "vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJUZWxlZ3JhbSDwn5GJ8J+PvCBAcGxhbkJfbmV0ICDigKIgMTAiLCJzY3kiOiJhdXRvIiwic25pIjoibGVhcm4uaGVhbHRoY2FyZWpvYnNodWJlbmhhbmNlbWVkaWNhbHByb2Zlc3Npb25hbHNraWxsc3RvZGF5LmNvbSIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9`",
       "latency": 22,

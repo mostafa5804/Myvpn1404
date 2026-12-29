@@ -1,6 +1,50 @@
 {
   "configs": [
     {
+      "protocol": "VLESS",
+      "config": "vless://f592a058-bfb6-447e-b849-fd169b65b301@103.162.14.250:25272?security=reality&encryption=none&pbk=G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU&headerType=http&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=f3a10622fe#%40vpnbaz%20%F0%9F%9B%B8",
+      "latency": 240,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/28561",
+      "source_link": "https://t.me/anty_filter/24915",
+      "flag": "🇻🇳",
+      "country": "Vietnam",
+      "ts": 1798577746.94324
+    },
+    {
+      "protocol": "VLESS",
+      "config": "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#%40vpnbaz%20%F0%9F%8C%8A",
+      "latency": 86,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/28560",
+      "source_link": "https://t.me/anty_filter/24915",
+      "flag": "🇩🇪",
+      "country": "Germany",
+      "ts": 1798577746.3427818
+    },
+    {
+      "protocol": "SS",
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.171:19999#%40vpnbaz%20%E2%98%82%EF%B8%8F",
+      "latency": 101,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/28559",
+      "source_link": "https://t.me/anty_filter/24915",
+      "flag": "🇨🇭",
+      "country": "Switzerland",
+      "ts": 1798577745.937313
+    },
+    {
+      "protocol": "SS",
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.117:19999#%40vpnbaz%20%E2%AD%90",
+      "latency": 109,
+      "channel": "VPN MARKET",
+      "t_link": "https://t.me/myvpn1404/28558",
+      "source_link": "https://t.me/anty_filter/24915",
+      "flag": "🇨🇭",
+      "country": "Switzerland",
+      "ts": 1798577745.555441
+    },
+    {
       "protocol": "VMESS",
       "config": "vmess://eyJhZGQiOiIxMjkuMTQ2Ljc3LjI0OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMTI5LjE0Ni43Ny4yNDgiLCJpZCI6ImY4MzZjNzM2LTg3ZmMtNGZkZS1hYWJjLTAwODU3ZWNkZmYzZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9jY3R2MTMubTN1OD9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiIzOTQ5NSIsInBzIjoiVGVsZWdyYW0g8J+RifCfj7wgQHBsYW5CX25ldCAg4oCiIDEwIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==`",
       "latency": 4155,

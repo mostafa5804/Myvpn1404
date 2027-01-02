@@ -1,6 +1,17 @@
 {
   "configs": [
     {
+      "protocol": "SLIPNET_ENC",
+      "config": "slipnet-enc://AXgPGqrXD8EeTPM/dA9D3XwbGrw3gu8L21OXNvVVJTklGJm0aEI+u3Lz20uxzInotzdcB/O6G9h5Sx0LBruQ2jiwUnUPxTapzs1v34Ynt1e0e2davQhIvjvZqRUoWMzCev54he2qbKYQPBh3LSQD+TgQjNIn6dTEUniw0hpIpQtzzMwqyYs3h7LLBN6evNeqkFa5Dl1+umFqjN6TeOUXViKJEHL6M2WIx2dMfbrqJGNivV2NTfaLssl4wiZJMUt/PqnSIEqnYFSd3ApewFhI3Y9y5tXw56e1ujvnJVoCiEvOf2/wcUMIctyw7W8ghulGI14KOLUAk/6sfrF3ApyjI3SdesXZBMIxQxVGERm/taePxqssTPJcJ7ALfFSRgzOxPIfb0NDM+bVFgB6g1sZu9jrKo3sTiNosbdCyecJ4qSq9y2y0/jwPsSzhYVSlW6Fbf94BK97xLV0nTo604Z8Kki/uXcoDBRWYCDcQ0buCFZWzMNLyjEtNdlj5o46zZ7sGksbOWG+ZrcA+hG7RVgY82zUmKSGFgILRzSrNy/HZ26P9TPKO6QCdFBtXHOsHRDV9k7rfdsi0+OOLlMUnHAXAZ+dHGa3EgAj+Qv9uasr1vb9W4OEDyA7ZuyQW5iNBkqX4qnLfeQsq7H6RMQNsMkO+jAevba1DzOx6h1vE6+acXsLq1i6tDo/m9aMl8rDGipvpcsr9f3o=```",
+      "latency": 50,
+      "channel": "TirexNet",
+      "t_link": "https://t.me/myvpn1404/28913",
+      "source_link": "https://t.me/TirexNet/5920",
+      "flag": "🏴‍☠️",
+      "country": "SlipNet",
+      "ts": 1798904209.6932342
+    },
+    {
       "protocol": "SS",
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A@108.181.121.170:443?#%40Proxymelimon",
       "latency": 126,
@@ -32,20 +43,119 @@
       "flag": "🇫🇷",
       "country": "France",
       "ts": 1798834385.745522
-    },
-    {
-      "protocol": "VLESS",
-      "config": "vless://31c94baf-cd77-41e0-b170-f1de6ae3d15c@216.167.91.169:443?encryption=none&pbk=BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU&fp=firefox&type=tcp&security=reality&flow=xtls-rprx-vision&host=%2F%3FTelegram---isor1n---isor1n---isor1n---isor1n&headerType=none&sid=d6cd640b1c990d5a&sni=www.microsoft.com#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40isor1n",
-      "latency": 55,
-      "channel": "منبع ضد اختلال | SORiN VPN",
-      "t_link": "https://t.me/myvpn1404/28677",
-      "source_link": "https://t.me/isor1n/8333",
-      "flag": "🇺🇸",
-      "country": "United States",
-      "ts": 1798803196.4746497
     }
   ],
   "proxies": [
+    {
+      "key": "62.60.184.22:8880",
+      "link": "tg://proxy?server=62.60.184.22&port=8880&secret=EERighJJvXrFGRMCIMJdCQ",
+      "channel": "کانفیگ رایگان",
+      "t_link": "https://t.me/myvpn1404/28919",
+      "source_link": "https://t.me/configraygan/8366",
+      "latency": 155,
+      "flag": "🇮🇷",
+      "ts": 1798904254.1664882
+    },
+    {
+      "key": "62.60.184.176:8880",
+      "link": "tg://proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "channel": "کانفیگ رایگان",
+      "t_link": "https://t.me/myvpn1404/28918",
+      "source_link": "https://t.me/configraygan/8367",
+      "latency": 153,
+      "flag": "🇮🇷",
+      "ts": 1798904253.8567216
+    },
+    {
+      "key": "62.60.190.104:2020",
+      "link": "tg://proxy?server=62.60.190.104&port=2020&secret=00000000000000000000000000000000",
+      "channel": "کانفیگ رایگان",
+      "t_link": "https://t.me/myvpn1404/28917",
+      "source_link": "https://t.me/configraygan/8367",
+      "latency": 143,
+      "flag": "🇮🇷",
+      "ts": 1798904253.5610268
+    },
+    {
+      "key": "62.60.190.253.suser.ir:443",
+      "link": "tg://proxy?server=62.60.190.253.suser.ir&port=443&secret=00000000000000000000000000000000",
+      "channel": "کانفیگ رایگان",
+      "t_link": "https://t.me/myvpn1404/28916",
+      "source_link": "https://t.me/configraygan/8371",
+      "latency": 371,
+      "flag": "🇮🇷",
+      "ts": 1798904253.2010906
+    },
+    {
+      "key": "85.133.219.137:8443",
+      "link": "tg://proxy?server=85.133.219.137&port=8443&secret=104462821249bd7ac519130220c25d09",
+      "channel": "کانفیگ رایگان",
+      "t_link": "https://t.me/myvpn1404/28915",
+      "source_link": "https://t.me/configraygan/8374",
+      "latency": 147,
+      "flag": "🇮🇷",
+      "ts": 1798904252.8588133
+    },
+    {
+      "key": "62.60.190.252.suser.ir:8880",
+      "link": "tg://proxy?server=62.60.190.252.suser.ir&port=8880&secret=104462821249bd7ac519130220c25d09",
+      "channel": "کانفیگ رایگان",
+      "t_link": "https://t.me/myvpn1404/28914",
+      "source_link": "https://t.me/configraygan/8375",
+      "latency": 296,
+      "flag": "🇮🇷",
+      "ts": 1798904252.509365
+    },
+    {
+      "key": "62.60.190.105:2020",
+      "link": "tg://proxy?server=62.60.190.105&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D)",
+      "channel": "منبع ضد اختلال | SORiN VPN",
+      "t_link": "https://t.me/myvpn1404/28912",
+      "source_link": "https://t.me/isor1n/8479",
+      "latency": 141,
+      "flag": "🇮🇷",
+      "ts": 1798904184.6615238
+    },
+    {
+      "key": "62.60.190.105:2020",
+      "link": "tg://proxy?server=62.60.190.105&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+      "channel": "ghalagyann",
+      "t_link": "https://t.me/myvpn1404/28911",
+      "source_link": "https://t.me/ghalagyann/21794",
+      "latency": 141,
+      "flag": "🇮🇷",
+      "ts": 1798904166.7356699
+    },
+    {
+      "key": "62.60.190.102:2020",
+      "link": "tg://proxy?server=62.60.190.102&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+      "channel": "ghalagyann",
+      "t_link": "https://t.me/myvpn1404/28910",
+      "source_link": "https://t.me/ghalagyann/21794",
+      "latency": 149,
+      "flag": "🇮🇷",
+      "ts": 1798904166.4018943
+    },
+    {
+      "key": "62.60.190.104:2020",
+      "link": "tg://proxy?server=62.60.190.104&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+      "channel": "ghalagyann",
+      "t_link": "https://t.me/myvpn1404/28909",
+      "source_link": "https://t.me/ghalagyann/21794",
+      "latency": 143,
+      "flag": "🇮🇷",
+      "ts": 1798904166.0996654
+    },
+    {
+      "key": "62.60.190.103:2020",
+      "link": "tg://proxy?server=62.60.190.103&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D",
+      "channel": "ghalagyann",
+      "t_link": "https://t.me/myvpn1404/28908",
+      "source_link": "https://t.me/ghalagyann/21794",
+      "latency": 140,
+      "flag": "🇮🇷",
+      "ts": 1798904165.72342
+    },
     {
       "key": "213.207.241.14:8443",
       "link": "tg://proxy?server=213.207.241.14&port=8443&secret=1603010200010001fc030386e24c3add",
@@ -935,127 +1045,7 @@
       "latency": 112,
       "flag": "🇮🇷",
       "ts": 1798854795.2023952
-    },
-    {
-      "key": "85.133.200.71:2053",
-      "link": "tg://proxy?server=85.133.200.71&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-      "channel": "پروکسی و کانفیگ رایگان",
-      "t_link": "https://t.me/myvpn1404/28818",
-      "source_link": "https://t.me/Proxymelimon/24035",
-      "latency": 120,
-      "flag": "🇮🇷",
-      "ts": 1798854794.9073002
-    },
-    {
-      "key": "85.133.200.167:2053",
-      "link": "tg://proxy?server=85.133.200.167&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ)",
-      "channel": "پروکسی و کانفیگ رایگان",
-      "t_link": "https://t.me/myvpn1404/28817",
-      "source_link": "https://t.me/Proxymelimon/24035",
-      "latency": 114,
-      "flag": "🇮🇷",
-      "ts": 1798854794.5966394
-    },
-    {
-      "key": "85.133.200.84:2096",
-      "link": "tg://proxy?server=85.133.200.84&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ)",
-      "channel": "پروکسی و کانفیگ رایگان",
-      "t_link": "https://t.me/myvpn1404/28816",
-      "source_link": "https://t.me/Proxymelimon/24035",
-      "latency": 113,
-      "flag": "🇮🇷",
-      "ts": 1798854794.3188055
-    },
-    {
-      "key": "85.133.200.70:2053",
-      "link": "tg://proxy?server=85.133.200.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-      "channel": "پروکسی و کانفیگ رایگان",
-      "t_link": "https://t.me/myvpn1404/28815",
-      "source_link": "https://t.me/Proxymelimon/24035",
-      "latency": 112,
-      "flag": "🇮🇷",
-      "ts": 1798854794.0522006
-    },
-    {
-      "key": "85.133.200.71:2053",
-      "link": "tg://proxy?server=85.133.200.71&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ)",
-      "channel": "پروکسی و کانفیگ رایگان",
-      "t_link": "https://t.me/myvpn1404/28814",
-      "source_link": "https://t.me/Proxymelimon/24035",
-      "latency": 123,
-      "flag": "🇮🇷",
-      "ts": 1798854793.7498977
-    },
-    {
-      "key": "62.60.223.105:8443",
-      "link": "tg://proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-      "channel": "ghalagyann",
-      "t_link": "https://t.me/myvpn1404/28812",
-      "source_link": "https://t.me/ghalagyann/21774",
-      "latency": 125,
-      "flag": "🇮🇷",
-      "ts": 1798854781.3191376
-    },
-    {
-      "key": "62.60.184.142:8880",
-      "link": "tg://proxy?server=62.60.184.142&port=8880&secret=104462821249bd7ac519130220c25d09",
-      "channel": "ghalagyann",
-      "t_link": "https://t.me/myvpn1404/28811",
-      "source_link": "https://t.me/ghalagyann/21775",
-      "latency": 116,
-      "flag": "🇮🇷",
-      "ts": 1798854781.0401998
-    },
-    {
-      "key": "62.60.184.151:2053",
-      "link": "tg://proxy?server=62.60.184.151&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ)",
-      "channel": "iRo Proxy | پروکسی",
-      "t_link": "https://t.me/myvpn1404/28810",
-      "source_link": "https://t.me/iroproxy/58787",
-      "latency": 137,
-      "flag": "🇮🇷",
-      "ts": 1798853127.5630217
-    },
-    {
-      "key": "62.60.184.152:2053",
-      "link": "tg://proxy?server=62.60.184.152&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-      "channel": "iRo Proxy | پروکسی",
-      "t_link": "https://t.me/myvpn1404/28809",
-      "source_link": "https://t.me/iroproxy/58787",
-      "latency": 1202,
-      "flag": "🇮🇷",
-      "ts": 1798853127.2525775
-    },
-    {
-      "key": "62.60.184.153:2053",
-      "link": "tg://proxy?server=62.60.184.153&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ)",
-      "channel": "iRo Proxy | پروکسی",
-      "t_link": "https://t.me/myvpn1404/28808",
-      "source_link": "https://t.me/iroproxy/58787",
-      "latency": 137,
-      "flag": "🇮🇷",
-      "ts": 1798853126.9513764
-    },
-    {
-      "key": "62.60.184.153:2053",
-      "link": "tg://proxy?server=62.60.184.153&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-      "channel": "iRo Proxy | پروکسی",
-      "t_link": "https://t.me/myvpn1404/28807",
-      "source_link": "https://t.me/iroproxy/58787",
-      "latency": 135,
-      "flag": "🇮🇷",
-      "ts": 1798853126.650347
     }
   ],
-  "files": [
-    {
-      "name": "پرسرعت.npvt",
-      "ext": "NPVT",
-      "channel": "اینترنت ازاد",
-      "link": "https://t.me/mitivpn/19262",
-      "t_link": "https://t.me/myvpn1404/28678",
-      "original_caption": "همراه اول شدید ترین فیلترینگ رو داره الان برید ipv6 روشن کنید راحت کنید خودتون رو\n\nآموزش فعال سازی\n\nhttps://t.me/Ads27279/108",
-      "ts": 1798803244.5420244
-    }
-  ]
+  "files": []
 }
